@@ -1,6 +1,6 @@
 # Foxhole Arty
 
-Offline artillery, rocket and mortar calculator for Foxhole (Android, also runs in a desktop browser).
+Offline (only require internet connecton if you want to see update on map icons) artillery, rocket and mortar calculator for Foxhole (Android, also runs in a desktop browser).
 
 ## Features
 - Full world map (normal and satellite) with place names, optional base icons from the War API
