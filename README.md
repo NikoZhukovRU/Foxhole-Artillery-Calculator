@@ -2,6 +2,7 @@
 # ANDROID Foxhole Artillery Calculator
 
 Offline artillery, rocket and mortar calculator for Foxhole (Android, also runs in a desktop browser).
+I made it for self use as i hate alt tab on pc, but i thought hey, this would be a nice idea to share to you guys, fellow Collies and maybe Wardens too? 
 
 ## Features
 - Full world map (normal and satellite) with place names, optional base icons from the War API
