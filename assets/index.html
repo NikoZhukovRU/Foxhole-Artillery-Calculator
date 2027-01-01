@@ -948,7 +948,26 @@
         "Rocket Fire Wasp Nest (Warden)",
       ].forEach((t, i) => $("w").add(new Option(t, i)));
       [
-        60, 75, 60, 60, 60, 110, 100, 100, 130, 125, 200, 0, 0, 0, 175, 150, 150, 150, 150, 150,
+        [32, 52],
+        [32, 57],
+        [33, 50],
+        [34, 48],
+        [36, 51],
+        [36, 68],
+        [40, 64],
+        [40, 64],
+        [50, 75],
+        [109, 130],
+        [118, 202],
+        [19, 39],
+        [19, 39],
+        [23, 41],
+        [57, 92],
+        [65, 84],
+        [65, 84],
+        [63, 80],
+        [69, 81],
+        [68, 82],
       ].forEach((v, i) => (W[i][5] = v));
       const map = L.map("map", {
         crs: L.CRS.Simple,
@@ -1187,9 +1206,9 @@
               );
         };
         const wv = $("s").value / 100,
-          push = wv * $("k1").value;
-        if (push) {
-          const reach = b + push,
+          f0 = +$("k1").value;
+        if (wv && f0) {
+          const reach = b + wv * f0,
             dir = +$("d").value;
           L.polyline(
             Array.from({ length: 31 }, (_, n) => at(reach, dir - 45 + n * 3)),
@@ -1216,7 +1235,7 @@
           y = dy,
           w = 0;
         for (let i = 0; i < 8; i++) {
-          w = ($("s").value / 100) * (k0 + (k1 - k0) * clamp((Math.hypot(x, y) - a) / (b - a)));
+          w = ($("s").value / 100) * (k0 + (k1 - k0) * clamp((Math.hypot(dx, dy) - a) / (b - a)));
           x = dx - w * Math.sin(r);
           y = dy - w * Math.cos(r);
         }
@@ -1250,9 +1269,9 @@
         const i = $("w").value;
         let c;
         try {
-          c = JSON.parse(localStorage["d" + i]);
+          c = JSON.parse(localStorage["f" + i]);
         } catch (e) {}
-        [$("k0").value, $("k1").value] = c || [Math.round((W[i][5] * W[i][1]) / W[i][2]), W[i][5]];
+        [$("k0").value, $("k1").value] = c || W[i][5];
         calc();
       }
       $("w").onchange = weapon;
@@ -1331,13 +1350,13 @@
       $("wc").onclick = () => ($("wind").hidden = true);
       $("kd").onclick = () => {
         try {
-          localStorage.removeItem("d" + $("w").value);
+          localStorage.removeItem("f" + $("w").value);
         } catch (e) {}
         weapon();
       };
       $("k0").oninput = $("k1").oninput = () => {
         try {
-          localStorage["d" + $("w").value] = JSON.stringify([+$("k0").value, +$("k1").value]);
+          localStorage["f" + $("w").value] = JSON.stringify([+$("k0").value, +$("k1").value]);
         } catch (e) {}
         calc();
       };
