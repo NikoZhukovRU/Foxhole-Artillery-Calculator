@@ -1,4 +1,4 @@
-# Foxhole Arty
+# ANDROID Foxhole Artillery Calculator
 
 Offline artillery, rocket and mortar calculator for Foxhole (Android, also runs in a desktop browser).
 
