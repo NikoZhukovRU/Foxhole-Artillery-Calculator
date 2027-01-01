@@ -5,7 +5,7 @@
 Offline Android artillery, rocket and mortar calculator for Foxhole (only require to connect internet if you want to see map icons changes, otherwise it works without internet)
 I made it for self use as i hate alt tab on pc, but i thought hey, this would be a nice idea to share to you guys, fellow Collies and maybe Wardens too? 
 
-Quick Guie: the gun is draggable, you need to hold the gun for 1s and you can move it freely, using the clear button on the top to remove the gun so that you can move it to other location quickly. small keypad is to adjust the gun to the correct position due to the common issue with mobile touchscreen that when you lift your finger off the screen, artilery position can slightly shift the position.
+Quick guide: the gun is draggable, you need to hold the gun for 1s and you can move it freely, using the clear button on the top to remove the gun so that you can move it to other location quickly. small keypad is to adjust the gun to the correct position due to the common issue with mobile touchscreen that when you lift your finger off the screen, artilery position can slightly shift the position.
 
 ## Features
 - Full world map (normal and satellite) with place names, optional base icons from the War API
