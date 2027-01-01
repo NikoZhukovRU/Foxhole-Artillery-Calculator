@@ -26,3 +26,10 @@ Wind drift values are estimates; check them in game. Range and spread figures co
 - Tinos font (SIL Open Font License, see assets/font.LICENSE)
 
 Non-commercial use only.
+
+some screenshots from the app, it works vertically and horizontally
+<img width="2256" height="1000" alt="IMG_20270102_055203" src="https://github.com/user-attachments/assets/4564c651-16e2-4751-942e-1d9b88cfba37" />
+<img width="1080" height="2340" alt="Screenshot_2027-01-02-05-51-09-177_com artillerycalculator foxhole" src="https://github.com/user-attachments/assets/de83a778-1c61-4784-ad74-97afb5060e26" />
+<img width="1080" height="2116" alt="IMG_20270102_055051" src="https://github.com/user-attachments/assets/9ace8ece-8880-4540-b88c-57466f6ebfd9" />
+
+
