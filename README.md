@@ -1,3 +1,4 @@
+
 # ANDROID Foxhole Artillery Calculator
 
 Offline artillery, rocket and mortar calculator for Foxhole (Android, also runs in a desktop browser).
@@ -28,6 +29,10 @@ Wind drift values are estimates; check them in game. Range and spread figures co
 Non-commercial use only.
 
 some screenshots from the app, it works vertically and horizontally
-
+<img width="422" height="870" alt="Screenshot 2027-01-02 055432" src="https://github.com/user-attachments/assets/e99b34e3-faa8-43d7-8f65-5cfffef9c719" />
+------
+<img width="2256" height="1000" alt="IMG_20270102_055203" src="https://github.com/user-attachments/assets/58a9afa4-39fa-41c6-980e-d05c7cf20932" />
+------
+<img width="1080" height="2116" alt="IMG_20270102_055051" src="https://github.com/user-attachments/assets/b4de557f-b354-4ae3-b9ec-050bbd94d54e" />
 
 
